@@ -1,0 +1,32 @@
+{
+  "clip_vision/dino_v3_vit_l.safetensors": {
+    "repo": "Comfy-Org/TRELLIS.2",
+    "bytes": 1212559776,
+    "sha256": "5cb785e458de7c460579082418af81f5c62380c181599344bdc60898c63468ee"
+  },
+  "diffusion_models/trellis_2_int8_convrot.safetensors": {
+    "repo": "Comfy-Org/TRELLIS.2",
+    "bytes": 5253048192,
+    "sha256": "d01952ad137213f6a868f86b6b877026276f84af5eec23069217475a0bad3a31"
+  },
+  "vae/trellis_2_shape_vae_bf16.safetensors": {
+    "repo": "Comfy-Org/TRELLIS.2",
+    "bytes": 1095844024,
+    "sha256": "de0cb4949a76c59ee5c091a995a69bcc8c51d5aeda939f0c641a50d2a72341f4"
+  },
+  "background_removal/birefnet.safetensors": {
+    "repo": "Comfy-Org/BiRefNet",
+    "bytes": 444473596,
+    "sha256": "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154"
+  },
+  "clip_vision/dino_v3_L_naf_fp32.safetensors": {
+    "repo": "Comfy-Org/Pixal3D",
+    "bytes": 1215214176,
+    "sha256": "4ad2ec4e0879a5b5b04cd97325cc37da954a7b6edca5170b86510f17f2b2290f"
+  },
+  "diffusion_models/pixal3d_multiview_int8_convrot.safetensors": {
+    "repo": "Comfy-Org/Pixal3D",
+    "bytes": 5584555824,
+    "sha256": "6b1eb3328930d921d3b57508d9c46cceec1c174dcedeebc14f176ab67d49f477"
+  }
+}

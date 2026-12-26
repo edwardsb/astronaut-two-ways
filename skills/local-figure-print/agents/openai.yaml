@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Figure Print"
+  short_description: "Turn images or a sculpt into a verified printable figure"
+  default_prompt: "Use $local-figure-print to prepare my reference views or sculpt for a single-piece print, and check the slice for my printer."
